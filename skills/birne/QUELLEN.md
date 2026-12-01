@@ -32,7 +32,7 @@ diff <(sed -e '1d' -e '/aria-label=/d' -e '/===== ZEICHNUNG/,$d' blatt-vorlage.h
 
 ## Änderungen
 
-- **01.12.2026, ohne neue Fassung.** Schriften eingebettet statt von Google geladen (Datenschutz: kein Abruf
+- **01.12.2026, 1.2.1.** Schriften eingebettet statt von Google geladen (Datenschutz: kein Abruf
   beim Öffnen, auch nicht im Headless-Chrome). Barlow Semi Condensed 400/700 und Yuji Syuku, je nur Latin,
   als woff2 im `<style>` der Vorlagen und Blätter, SIL OFL 1.1, Texte in `LICENSES/OFL-*.txt`.
 - **17.11.2026, ohne neue Fassung.** Unser eigenes Deployment als Blatt in `docs/deployment/`: schwarz-weiß,
