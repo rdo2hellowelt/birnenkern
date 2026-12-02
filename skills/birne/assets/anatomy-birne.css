@@ -1,0 +1,18 @@
+/* Birne-Look für Anatomy (wheresryan22/anatomy, MIT): Tusche auf Weiß, Grautöne nur zart, Copic sparsam.
+   Einsetzen: nach ISO_CSS in die Seite legen und <body class="iso" data-theme="birne"> setzen.
+   Tonleiter: hi = Kontur/Tusche dick, mid = Tusche dünn, lo = Hilfslinie, faint = Schraffur-Grau.
+   Akzente (red/green/blue) sind Copic-Farben aus Birne bunt: R27, YG03, B21. Seit 01.12.2026. */
+.iso[data-theme="birne"]{
+  color-scheme:light;
+  --anatomy-page:#ececec;--anatomy-card:#ffffff;--anatomy-text:#444444;--anatomy-strong:#111111;--anatomy-muted:#7a7a7a;
+  --anatomy-paper:#ffffff;--anatomy-face:#ffffff;--anatomy-top:#ffffff;
+  --anatomy-shade-0:#d9d9d9;--anatomy-shade-1:#e6e6e6;--anatomy-shade-2:#f0f0f0;--anatomy-shade-3:#f8f8f8;
+  --anatomy-lit-top:#ffffff;--anatomy-lit-shade:#f3f3f3;
+  --anatomy-hi:#111111;--anatomy-mid:#2b2b2b;--anatomy-lo:#5a5a5a;--anatomy-faint:#9a9a9a;--anatomy-lit:#000000;
+  --anatomy-halo:#111111;--anatomy-halo-opacity:.12;--anatomy-dot:#111111;
+  --anatomy-red:#df4338;--anatomy-green:#9cc07e;--anatomy-blue:#aab4bf;
+  --anatomy-lift:0 0 0 1.2px #111111;
+}
+body[data-theme="birne"]{color-scheme:light;background:#ececec}
+.iso[data-theme="birne"] .iso-card,.iso[data-theme="birne"] .iso-plate{border-radius:0}
+.iso[data-theme="birne"] .iso-edge{stroke-linejoin:miter}

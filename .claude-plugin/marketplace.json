@@ -9,7 +9,7 @@
     {
       "name": "birne",
       "description": "Zeichnet Aufbau mit Wegen, Ablauf mit Zeitpunkten oder Projektstand als technisches Blatt nach DIN, schwarz-weiß oder bunt.",
-      "version": "1.2.1",
+      "version": "1.3.0",
       "author": {
         "name": "Hans M."
       },

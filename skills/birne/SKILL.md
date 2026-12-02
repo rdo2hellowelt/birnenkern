@@ -114,6 +114,21 @@ steht `modus('bunt')` gleich nach `rahmen()`. Dann gilt zusätzlich:
 - **Pinsel** sparsam: ein Ensō, eine Skizze. Weiß hat Platz. Keine japanischen Zeichen, keine Siegel, keine senkrechte Schrift.
 - **Farbige Linien nie durch die Schrift.** Markierung eines Titels nur als dicker Copic-Schwung darunter, breiter als der Titel (macht `titel()`), nie als dünner Strich.
 
+## Modus Körper (mit Anatomy)
+
+Wenn ein Ablauf als **Gegenstand** besser erklärt ist als als Blatt (ein Pool als Trichter, eine Prüfung
+als Waage), baut der Skill **Anatomy** (wheresryan22/anatomy, MIT, installiert unter
+`~/.claude/skills/anatomy`) die Figur: Körper mit vier Schattentönen, richtige Verdeckung, Prüfskript
+(`kit/audit.mjs`, `scripts/lines.mjs`), auf Wunsch Bewegung und Druck als A4-PDF (`scripts/print.mjs`).
+
+- Erst Anatomys `SKILL.md` lesen und seinem Ablauf folgen (Zahlen sammeln, Teileliste, bauen, prüfen).
+- **Birne-Look:** die helle Fassung bauen (`--light`), dann `assets/anatomy-birne.css` nach dem
+  Anatomy-CSS einsetzen und `data-theme="birne"` setzen: Tusche statt Grau, eckige Karte, Copic-Akzente
+  R27 · YG03 · B21. Farbe nur, wo sie etwas bedeutet.
+- Die Figur steht allein oder als Detail in einem Blatt; Beschriftung, Schriftfeld und Blocksatz bleiben
+  Birnes Regeln.
+- Nicht veröffentlichen in Anatomys Galerie, außer es wird ausdrücklich verlangt.
+
 ## Schrift und Text
 
 - Schrift-Stapel: DIN 1451 Mittelschrift (wo installiert), DIN Alternate, Bahnschrift, Barlow Semi Condensed als

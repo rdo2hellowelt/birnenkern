@@ -1,7 +1,7 @@
 {
   "name": "birne",
   "description": "Zeichnet einen Zusammenhang als technisches Blatt nach DIN, Tusche auf Weiß: Rahmen mit Zonen, Schriftfeld unten rechts, Linienarten statt Farbe, Draufsicht, Schnitt, Detail, Zeitachse und Tabellen. Auf Wunsch bunt und in Farbe: Copic, Staffage, Ansicht, Grundriss, Schnitt, Werkstück.",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "author": {
     "name": "Hans M."
   },
