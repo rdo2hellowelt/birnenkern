@@ -1,5 +1,5 @@
 /* Birne-Look für Anatomy (wheresryan22/anatomy, MIT): Tusche auf Weiß, Grautöne nur zart, Copic sparsam.
-   Einsetzen: nach ISO_CSS in die Seite legen und <body class="iso" data-theme="birne"> setzen.
+   Einsetzen: nach ISO_CSS in die Seite legen und am body class="iso" und data-theme="birne" setzen.
    Tonleiter: hi = Kontur/Tusche dick, mid = Tusche dünn, lo = Hilfslinie, faint = Schraffur-Grau.
    Akzente (red/green/blue) sind Copic-Farben aus Birne bunt: R27, YG03, B21. Seit 01.12.2026. */
 .iso[data-theme="birne"]{
